@@ -1,0 +1,29 @@
+confirmation_tiers:
+  safe:
+    description: "No confirmation required"
+    actions:
+      - open
+      - focus
+
+  careful:
+    description: "Soft confirmation (y/n prompt)"
+    actions:
+      - close
+      - minimize_all
+    prompt: "Proceed with {action} {target}? (y/n): "
+
+  dangerous:
+    description: "Hard confirmation (type 'confirm')"
+    actions:
+      - kill_process
+      - close_all
+      - shutdown
+    prompt: "This is a destructive action. Type 'confirm' to proceed: "
+    required_input: "confirm"
+
+logging:
+  enabled: true
+  file: "nedi/logs/actions.log"
+  format: "{timestamp} | {intent} | {target} | {result}"
+  max_size_mb: 10
+  backup_count: 3

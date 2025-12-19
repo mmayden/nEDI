@@ -1,0 +1,25 @@
+apps:
+  notepad:
+    aliases: ["notepad", "notes", "text editor"]
+    launch: "notepad.exe"
+    window_title_contains: "Notepad"
+
+  explorer:
+    aliases: ["explorer", "file explorer", "files", "folders"]
+    launch: "explorer.exe"
+    window_title_contains: "File Explorer"
+
+  task_manager:
+    aliases: ["task manager", "taskmgr", "tasks", "processes"]
+    launch: "taskmgr.exe"
+    window_title_contains: "Task Manager"
+
+  terminal:
+    aliases: ["terminal", "windows terminal", "wt", "shell"]
+    launch: "wt.exe"
+    window_title_contains: "Terminal"
+
+  brave:
+    aliases: ["brave", "browser", "web"]
+    launch: "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe"
+    window_title_contains: "Brave"
