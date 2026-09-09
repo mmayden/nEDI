@@ -1,6 +1,6 @@
 # NEDI - Personal Desktop Assistant
 
-A local-first, Jarvis-like personal assistant for Windows that controls desktop applications, learns your command patterns, and responds with personality.
+A local-first, EDI-inspired personal assistant for Windows that controls desktop applications, learns your command patterns, and responds with personality.
 
 ## Features
 
